@@ -1,0 +1,42 @@
+@media (max-width: 760px) {
+  .section-shell { width: min(100% - 34px, 540px); }
+  .hero { min-height: 90vh; padding-top: 80px; }
+  .hero h1 { font-size: 62px; }
+  .hero-stamp { width: 105px; height: 105px; right: 3%; top: 23%; font-size: 42px; }
+  .hero-stamp small { font-size: 7px; top: 20px; }
+  .hero-copy { font-size: 16px; max-width: 420px; }
+  .hero-actions { align-items: stretch; flex-direction: column; width: max-content; }
+  .button { justify-content: center; }
+  .letter { padding-top: 30px; }
+  .letter-card { margin: 24px 0 0; padding: 30px 25px; }
+  .letter-topline { display: block; line-height: 2; }
+  .letter-topline span + span { display: block; }
+  .letter-card p { font-size: 17px; }
+  .story { padding-top: 25px; }
+  .story-heading { display: block; }
+  .story h2 { margin-top: 26px; }
+  .timeline { display: block; margin-top: 35px; }
+  .timeline-card { padding: 26px 0 31px; border-top: 0; border-bottom: 1px solid var(--line); }
+  .timeline-line { display: none; }
+  .timeline-icon { margin-top: 20px; }
+  .promise-card { padding: 45px 25px; }
+  .promise-decoration { font-size: 140px; }
+  .promise-grid { grid-template-columns: 1fr; gap: 22px; margin-top: 40px; }
+  .promise-grid p { max-width: 100%; margin-bottom: 0; }
+  .garden { display:block; padding-bottom:100px; }
+  .garden-intro p { max-width:100%; }
+  .heart-garden { min-height:300px; margin-top:35px; }
+  .memory-heart span { font-size:48px; }
+  .finale h2 { font-size: 38px; }
+  .finale-copy { font-size: 15px; }
+  .watermark { right: 12px; bottom: 12px; }
+  .acceptance { padding-bottom: 80px; }
+  .response-choices { flex-direction: column; align-items: stretch; }
+  .signature-input-wrap { flex-direction: column; align-items: stretch; }
+  .live-preview { font-size: 26px; }
+  .love-particle.is-banner {
+    font-size: 11px;
+    padding: 6px 12px;
+    max-width: 75vw;
+  }
+}
