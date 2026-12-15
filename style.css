@@ -145,3 +145,152 @@ footer { text-align:center; padding:22px 20px 38px; color:#a398a4; font-size:11p
     transform: translate3d(var(--drift-end, -20px), 108vh, 0) rotate(var(--rot-end, 18deg)) scale(.95);
   }
 }
+/* Flower Bouquet Pop-Up Modal */
+.flower-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(53, 43, 61, .55);
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 9998;
+  animation: fadeIn .35s ease;
+}
+
+.flower-modal-card {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--cream);
+  border: 1px solid rgba(239, 111, 139, .35);
+  border-radius: 6px 32px 6px 32px;
+  padding: 36px 32px 30px;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(53, 43, 61, .28);
+  text-align: center;
+}
+
+.flower-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: transform .2s, background .2s, color .2s;
+}
+
+.flower-close-btn:hover {
+  background: var(--pink);
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+.flower-modal-card h2 {
+  font: 600 clamp(30px, 4.5vw, 44px)/1.05 'Offline Serif', serif;
+  letter-spacing: -.03em;
+  margin: 12px 0 22px;
+}
+
+.flower-modal-card h2 em {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.bouquet-showcase {
+  background: #fff;
+  border: 1px solid rgba(239, 111, 139, .22);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(107, 74, 90, .08);
+  margin-bottom: 20px;
+}
+
+.bouquet-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  background: #fff3f5;
+  overflow: hidden;
+}
+
+.bouquet-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease, opacity .3s ease;
+}
+
+.bouquet-tag {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  background: rgba(255, 250, 245, .92);
+  color: var(--ink);
+  font: 700 11px 'Offline Sans', sans-serif;
+  letter-spacing: .06em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(239, 111, 139, .3);
+}
+
+.bouquet-text {
+  padding: 20px 24px 22px;
+}
+
+.bouquet-text h3 {
+  font: 700 22px/1.25 'Offline Serif', serif;
+  color: var(--pink);
+  margin: 0 0 8px;
+}
+
+.bouquet-text p {
+  font: 16px/1.6 'Offline Serif', serif;
+  color: var(--muted);
+  margin: 0;
+}
+
+.bouquet-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.bouquet-tab {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font: 700 11px 'Offline Sans', sans-serif;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.bouquet-tab:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
+.bouquet-tab.active {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(239, 111, 139, .28);
+}
+
+.flower-modal-actions {
+  display: flex;
+  justify-content: center;
+}
