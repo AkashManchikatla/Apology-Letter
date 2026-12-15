@@ -212,8 +212,7 @@
     triggerLoveShower('seal');
     showToast('Sealed with love forever, ' + signedName + '! Mmwahh 💋');
   });
-  // Flower Bouquet Pop-Up & Petal Shower
-  const bouquets = [
+ const bouquets = [
     {
       tag: '🌷 Fresh Tulips',
       title: 'You are my tulip, jaanu.',
@@ -224,7 +223,7 @@
       tag: '🌹 Deep Red Roses',
       title: 'You are my forever rose, Risha.',
       quote: 'Through every season and every mood, my heart will always choose you first, meri jaan.',
-      img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🌸 Pink Peonies',
