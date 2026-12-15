@@ -212,6 +212,126 @@
     triggerLoveShower('seal');
     showToast('Sealed with love forever, ' + signedName + '! Mmwahh 💋');
   });
+  // Flower Bouquet Pop-Up & Petal Shower
+  const bouquets = [
+    {
+      tag: '🌷 Fresh Tulips',
+      title: 'You are my tulip, jaanu.',
+      quote: 'Soft, rare, and effortlessly beautiful — you bring spring into my life every single day.',
+      img: 'https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80'
+    },
+    {
+      tag: '🌹 Deep Red Roses',
+      title: 'You are my forever rose, Risha.',
+      quote: 'Through every season and every mood, my heart will always choose you first, meri jaan.',
+      img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80'
+    },
+    {
+      tag: '🌸 Pink Peonies',
+      title: 'You are my sweetest bloom.',
+      quote: 'Just like peonies, your smile makes everything around you warmer, softer, and full of love.',
+      img: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=80'
+    },
+    {
+      tag: '🌻 Golden Sunflowers',
+      title: 'You are my sunflower, bangaram.',
+      quote: 'No matter how dark a day feels, one thought of you turns my whole world back toward the light.',
+      img: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=900&q=80'
+    },
+    {
+      tag: '🌺 Pastel Wildflowers',
+      title: 'You are my whole garden.',
+      quote: 'Wild, free, and wonderfully you — I never want to stop admiring every little detail of who you are.',
+      img: 'https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=900&q=80'
+    },
+    {
+      tag: '🪷 Pure White Lilies',
+      title: 'You are my peace, meri mumma.',
+      quote: 'Being with you feels calm, pure, and like coming home. I love you endlessly, Risha.',
+      img: 'https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=900&q=80'
+    }
+  ];
+
+  function triggerFlowerShower() {
+    const flowerEmojis = ['🌷', '🌹', '🌸', '🌺', '🌻', '💐', '🪷', '✨', '♡'];
+    for (let i = 0; i < 55; i++) {
+      setTimeout(() => {
+        const el = document.createElement('div');
+        el.className = 'love-particle is-emoji';
+        el.textContent = flowerEmojis[Math.floor(Math.random() * flowerEmojis.length)];
+        const duration = 3 + Math.random() * 2.2;
+        el.style.left = (Math.random() * 92) + 'vw';
+        el.style.top = '-40px';
+        el.style.setProperty('--dur', duration + 's');
+        el.style.setProperty('--size', (22 + Math.random() * 22) + 'px');
+        el.style.setProperty('--drift-mid', ((Math.random() - 0.5) * 80) + 'px');
+        el.style.setProperty('--drift-end', ((Math.random() - 0.5) * 130) + 'px');
+        el.style.setProperty('--rot-start', ((Math.random() - 0.5) * 35) + 'deg');
+        el.style.setProperty('--rot-end', ((Math.random() - 0.5) * 60) + 'deg');
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), duration * 1000 + 200);
+      }, i * 45);
+    }
+  }
+
+  const flowerModal = document.getElementById('flowerModal');
+  const openFlowersBtn = document.getElementById('openFlowersBtn');
+  const closeFlowerModal = document.getElementById('closeFlowerModal');
+  const bouquetImg = document.getElementById('bouquetImg');
+  const bouquetTag = document.getElementById('bouquetTag');
+  const bouquetHeading = document.getElementById('bouquetHeading');
+  const bouquetQuote = document.getElementById('bouquetQuote');
+  const bouquetTabs = document.querySelectorAll('.bouquet-tab');
+  const showerMoreFlowers = document.getElementById('showerMoreFlowers');
+
+  function selectBouquet(index) {
+    const item = bouquets[index];
+    if (!item) return;
+    bouquetImg.style.opacity = '0.35';
+    setTimeout(() => {
+      bouquetImg.src = item.img;
+      bouquetTag.textContent = item.tag;
+      bouquetHeading.textContent = item.title;
+      bouquetQuote.textContent = item.quote;
+      bouquetImg.style.opacity = '1';
+    }, 150);
+
+    bouquetTabs.forEach(tab => tab.classList.remove('active'));
+    if (bouquetTabs[index]) bouquetTabs[index].classList.add('active');
+  }
+
+  if (openFlowersBtn && flowerModal) {
+    selectBouquet(0); // Preload Tulips first
+
+    openFlowersBtn.addEventListener('click', function () {
+      flowerModal.classList.remove('hidden');
+      triggerFlowerShower();
+      showToast('A whole garden of bouquets for you, Risha 💐♡');
+    });
+
+    closeFlowerModal.addEventListener('click', function () {
+      flowerModal.classList.add('hidden');
+    });
+
+    // Close modal if she taps outside the card
+    flowerModal.addEventListener('click', function (e) {
+      if (e.target === flowerModal) {
+        flowerModal.classList.add('hidden');
+      }
+    });
+
+    bouquetTabs.forEach(tab => {
+      tab.addEventListener('click', function () {
+        const idx = Number(this.dataset.index);
+        selectBouquet(idx);
+      });
+    });
+
+    showerMoreFlowers.addEventListener('click', function () {
+      triggerFlowerShower();
+      showToast('You are my tulip, my rose, and my whole world 🌷🌹♡');
+    });
+  }
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); }), {threshold:.14});
   document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
 })();
