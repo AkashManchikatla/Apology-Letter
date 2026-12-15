@@ -38,5 +38,8 @@
     font-size: 11px;
     padding: 6px 12px;
     max-width: 75vw;
+    .flower-modal-card { padding: 28px 18px 24px; }
+  .bouquet-image-wrap { height: 205px; }
+  .bouquet-text h3 { font-size: 19px; }
   }
 }
