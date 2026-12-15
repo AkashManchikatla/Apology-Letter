@@ -217,37 +217,37 @@ const bouquets = [
       tag: '🌷 Fresh Tulips',
       title: 'You are my tulip, jaanu.',
       quote: 'Soft, rare, and effortlessly beautiful — you bring spring into my life every single day.',
-      img: 'https://images.unsplash.com/photo-1458122989516-8ef176c56d91?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🌹 Deep Red Roses',
       title: 'You are my forever rose, Risha.',
       quote: 'Through every season and every mood, my heart will always choose you first, meri jaan.',
-      img: 'https://images.unsplash.com/photo-1579353977828-2a4eab540b9a?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🌸 Pink Peonies',
       title: 'You are my sweetest bloom.',
       quote: 'Just like peonies, your smile makes everything around you warmer, softer, and full of love.',
-      img: 'https://images.unsplash.com/photo-1565889673228-c963fae33465?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🌻 Golden Sunflowers',
       title: 'You are my sunflower, bangaram.',
       quote: 'No matter how dark a day feels, one thought of you turns my whole world back toward the light.',
-      img: 'https://images.unsplash.com/photo-1525490829609-d166ddb58678?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🌺 Pastel Wildflowers',
       title: 'You are my whole garden.',
       quote: 'Wild, free, and wonderfully you — I never want to stop admiring every little detail of who you are.',
-      img: 'https://images.unsplash.com/photo-1618512977764-31e9f8b51645?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=900&q=80'
     },
     {
       tag: '🪷 Pure White Lilies',
       title: 'You are my peace, meri mumma.',
       quote: 'Being with you feels calm, pure, and like coming home. I love you endlessly, Risha.',
-      img: 'https://images.unsplash.com/photo-1509635214689-98ef31ec7e82?auto=format&fit=crop&w=900&q=80'
+      img: 'https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=900&q=80'
     }
   ];
   function triggerFlowerShower() {
