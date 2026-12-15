@@ -212,7 +212,7 @@
     triggerLoveShower('seal');
     showToast('Sealed with love forever, ' + signedName + '! Mmwahh 💋');
   });
-const bouquets = [
+  const bouquets = [
     {
       tag: '🌷 Fresh Tulips',
       title: 'You are my tulip, jaanu.',
@@ -223,7 +223,7 @@ const bouquets = [
       tag: '🌹 Deep Red Roses',
       title: 'You are my forever rose, Risha.',
       quote: 'Through every season and every mood, my heart will always choose you first, meri jaan.',
-      img: 'https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?auto=format&fit=crop&w=900&q=80'
+      img: 'roses.jpg'
     },
     {
       tag: '🌸 Pink Peonies',
@@ -250,6 +250,7 @@ const bouquets = [
       img: 'https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=900&q=80'
     }
   ];
+    
   function triggerFlowerShower() {
     const flowerEmojis = ['🌷', '🌹', '🌸', '🌺', '🌻', '💐', '🪷', '✨', '♡'];
     for (let i = 0; i < 55; i++) {
